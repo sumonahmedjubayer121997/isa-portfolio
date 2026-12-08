@@ -43,7 +43,7 @@ python-dateutil==4.0.0
     # via
     #   exchange-calendars
     #   pandas
-sentry-sdk==2.77.0
+sentry-sdk==3.0.2
     # via isa-collector (pyproject.toml)
 toolz==1.2.0
     # via exchange-calendars
