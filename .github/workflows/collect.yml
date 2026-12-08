@@ -57,7 +57,7 @@ jobs:
           T212_API_SECRET: ${{ secrets.T212_API_SECRET }}
           PRICE_PROVIDER: ${{ vars.PRICE_PROVIDER }}
         run: sleep 600 && python -m collector.collect
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: success() || failure()
         with:
           node-version: 22
