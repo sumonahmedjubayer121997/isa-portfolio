@@ -60,7 +60,7 @@ jobs:
       - name: Print the screenshots CI produced
         if: failure()
         run: tar czf - $(find test-results/visual -name '*-actual.png') | base64 -w 76 | sed 's/^/B64:/'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: visual-diffs
@@ -105,7 +105,7 @@ jobs:
       - run: npm run compute
       # Against the deployment artifacts (bundled functions, built pages, security headers), not the dev server.
       - run: npm run test:e2e:prod
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: e2e-report
