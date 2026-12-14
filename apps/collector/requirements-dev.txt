@@ -17,7 +17,7 @@ httpcore==1.0.9
     # via httpx
 httpx==0.29.0
     # via isa-collector (pyproject.toml)
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx
@@ -53,9 +53,9 @@ python-dateutil==4.0.0
     # via
     #   exchange-calendars
     #   pandas
-ruff==0.17.6
+ruff==0.17.7
     # via isa-collector (pyproject.toml)
-sentry-sdk==2.77.0
+sentry-sdk==3.1.0
     # via isa-collector (pyproject.toml)
 toolz==1.2.0
     # via exchange-calendars
